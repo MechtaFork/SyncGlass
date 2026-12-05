@@ -34,7 +34,7 @@ test('склонение «файл / файла / файлов» верно н�
 });
 
 test('путь в шапке панели не теряет порядок символов при rtl: метки слева направо по краям', () => {
-  for (const p of ['\\\\ALEXALOYSHA\\Work', 'C:\\Work', '\\\\nas\\share\\', 'D:\\']) {
+  for (const p of ['\\\\MECHTAFORK\\Work', 'C:\\Work', '\\\\nas\\share\\', 'D:\\']) {
     const t = api.pathLabel(p);
     assert.strictEqual(t, `\u200E${p}\u200E`, p);
     assert.strictEqual(t.replace(/\u200E/g, ''), p, 'кроме меток - ровно путь');
